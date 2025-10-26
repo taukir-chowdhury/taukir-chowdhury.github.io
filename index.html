@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Md Taukir Azam Chowdhury - Research Portfolio</title>
+    <!-- Load Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Use Inter font and configure Tailwind -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        'primary-blue': '#1c4587', // A professional dark blue
+                        'secondary-gray': '#f4f7f9',
+                    }
+                }
+            }
+        }
+    </script>
+    <!-- Custom styling for icons -->
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap');
+        .icon-link {
+            transition: color 0.2s;
+        }
+        .icon-link:hover {
+            color: #1c4587; /* primary-blue on hover */
+        }
+        /* Custom list style for research sections */
+        .research-list > li {
+            position: relative;
+            padding-left: 1.5rem;
+            margin-bottom: 0.5rem;
+        }
+        .research-list > li::before {
+            content: '•';
+            position: absolute;
+            left: 0;
+            color: #3b82f6; /* Blue dot */
+            font-weight: bold;
+        }
+        /* Style for the main container to look like a document */
+        .main-container {
+            max-width: 1000px;
+            margin: auto;
+            background-color: white;
+            padding: 4rem 1.5rem;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -2px rgba(0, 0, 0, 0.1);
+        }
+        .section-heading {
+            border-bottom: 2px solid #e5e7eb;
+            padding-bottom: 0.5rem;
+            margin-bottom: 1.5rem;
+        }
+        /* Add padding to the top of the body to account for the fixed nav bar */
+        body {
+            /* INCREASED padding-top for more space below the fixed nav bar */
+            padding-top: 6rem; 
+        }
+    </style>
+</head>
+<body class="bg-secondary-gray min-h-screen pt-8 pb-16 font-sans text-gray-800">
+
+    <!-- STICKY NAVIGATION BAR -->
+    <nav class="fixed top-0 left-0 right-0 bg-white border-b border-gray-200 shadow-md z-10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-end h-16 w-full"> 
+                <div class="flex space-x-6 md:space-x-8 md:pr-10"> 
+                    <a href="#about" class="flex items-center text-gray-600 hover:text-primary-blue transition duration-150 ease-in-out font-medium text-base md:text-lg border-b-2 border-transparent hover:border-primary-blue">
+                        About
+                    </a>
+                    <a href="#research" class="flex items-center text-gray-600 hover:text-primary-blue transition duration-150 ease-in-out font-medium text-base md:text-lg border-b-2 border-transparent hover:border-primary-blue">
+                        Research
+                    </a>
+                    <a href="#experience" class="flex items-center text-gray-600 hover:text-primary-blue transition duration-150 ease-in-out font-medium text-base md:text-lg border-b-2 border-transparent hover:border-primary-blue">
+                        Experience
+                    </a>
+                    <a href="#education" class="flex items-center text-gray-600 hover:text-primary-blue transition duration-150 ease-in-out font-medium text-base md:text-lg border-b-2 border-transparent hover:border-primary-blue">
+                        Education
+                    </a>
+                    <a href="#extracurricular" class="flex items-center text-gray-600 hover:text-primary-blue transition duration-150 ease-in-out font-medium text-base md:text-lg border-b-2 border-transparent hover:border-primary-blue">
+                        Extracurricular
+                    </a>
+                </div>
+            </div>
+        </div>
+    </nav>
+    
+    <div class="main-container rounded-lg md:rounded-xl">
+
+        <!-- 1. ABOUT SECTION (Header, Contact, News) -->
+        <header id="about" class="mb-8 pb-6 border-b border-gray-200 pt-8 -mt-8"> <!-- Anchor offset added -->
+            <div class="flex flex-col md:flex-row items-start md:items-center justify-between">
+                <div>
+                    <h1 class="text-4xl font-extrabold text-primary-blue mb-1">Md Taukir Azam Chowdhury</h1>
+                    <p class="text-xl font-medium text-gray-600 mb-4">Ph.D. Student in Computer Science, UCR</p>
+                    <p class="text-md text-gray-700 font-semibold max-w-2xl">
+                        I am a Ph.D. student at the Department of Computer Science and Engineering, University of California, Riverside, advised by Prof. Vagelis Hristidis.<br><br> My research focuses on the safety and robustness of natural language to SQL (NL2SQL) systems, investigating how large language models interpret and generate database queries securely. I also study how language models interact with web-retrieved information to provide accurate and diverse responses.
+
+                        <br><br>Before joining UCR, I worked on projects in computer vision and deep learning, including zero-shot semantic segmentation using dynamic kernels, real-time Bangla license-plate recognition, and vehicle tracking. My broader interests include safe and trustworthy AI systems in the context of natural language processing and web-based applications.
+                    </p>
+                </div>
+                <!-- Profile Image Placeholder (optional - if you add your image, replace the placeholder) -->
+                <!-- Profile Image --><div class="mt-4 md:mt-0 w-48 h-48 flex-shrink-0">
+                        <img src="taukir2.jpg" alt="Md Taukir Azam Chowdhury Profile Picture" class="w-full h-full object-cover rounded-full border-2 border-gray-300">
+</div>
+            </div>
+
+            <!-- Contact Links/Icons -->
+            <div class="mt-6 flex flex-wrap gap-4 text-gray-500">
+                <a href="mailto:mchow068@ucr.edu" class="flex items-center space-x-2 icon-link">
+                    <!-- Email Icon SVG -->
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                    <span>Email</span>
+                </a>
+                <a href="https://github.com/taukir-chowdhury" target="_blank" class="flex items-center space-x-2 icon-link">
+                    <!-- GitHub Icon SVG -->
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 3 5.09 5.09 0 0 0 17 4.77a5.09 5.09 0 0 0-3-.77c-1.28 0-2.5 0-3.75.5a3.37 3.37 0 0 0-.94 2.61V19"/></svg>
+                    <span>GitHub</span>
+                </a>
+                <a href="https://linkedin.com/in/taukir-azam16/" target="_blank" class="flex items-center space-x-2 icon-link">
+                    <!-- LinkedIn Icon SVG -->
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+                    <span>LinkedIn</span>
+                </a>
+                <a href="#" target="_blank" class="flex items-center space-x-2 icon-link">
+                    <!-- Google Scholar Icon SVG (using a simple book for representation) -->
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/><polyline points="10 10 14 10 14 14"/></svg>
+                    <span>Google Scholar</span>
+                </a>
+            </div>
+        </header>
+
+
+        <!-- NEWS/UPDATES SECTION (Kept under About) -->
+        <section class="mb-8">
+            <h2 class="text-2xl font-bold section-heading text-primary-blue">News & Updates</h2>
+            <ul class="space-y-3 text-gray-700">
+                <li class="relative pl-6">
+                    <span class="absolute left-0 text-primary-blue font-bold text-xl">•</span>
+                    <span class="font-semibold text-gray-900">[Sept 2024]</span> Started Ph.D. in Computer Science at the <span class="font-medium">University of California, Riverside (UCR)</span>, specializing in Question Answering.
+                </li>
+                <li class="relative pl-6">
+                    <span class="absolute left-0 text-primary-blue font-bold text-xl">•</span>
+                    <span class="font-semibold text-gray-900">[Dec 2023]</span> Our paper <span class="italic">"Improving Zero-Shot Semantic Segmentation using Dynamic Kernels"</span> was accepted to <span class="font-medium">DICTA 2023</span>.
+                </li>
+                <li class="relative pl-6">
+                    <span class="absolute left-0 text-primary-blue font-bold text-xl">•</span>
+                    <span class="font-semibold text-gray-900">[May 2023]</span> Graduated with a <span class="font-medium">BSc in Computer Science and Engineering</span> from Islamic University of Technology (IUT) with a CGPA of <span class="font-medium">3.92</span>.
+                </li>
+            </ul>
+        </section>
+
+
+        <!-- 2. RESEARCH SECTION -->
+        <section id="research" class="mb-8 pt-8 -mt-8"> <!-- Anchor offset added -->
+            <h2 class="text-2xl font-bold section-heading text-primary-blue">Research & Projects</h2>
+
+            <!-- 1. ZS3 with Dynamic Kernels (DICTA 2023) -->
+            <div class="mb-6 p-4 border border-gray-100 rounded-lg bg-white hover:shadow-lg transition duration-300">
+                <h3 class="text-xl font-semibold text-gray-900 mb-1">Improving Zero-Shot Semantic Segmentation using Dynamic Kernels</h3>
+                <p class="text-sm text-gray-500 mb-3">Undergraduate Thesis | DICTA 2023</p>
+                <ul class="research-list text-gray-700 text-base space-y-2">
+                    <li>Proposed a novel pipeline/model (ZSK-Net) for pixel-wise classifying unseen objects in an image.</li>
+                    <li>Utilized Dynamic Kernels to enhance mask proposal generation and leveraged CLIP architecture for improved segment classification.</li>
+                    <li>Achieved state-of-the-art results, surpassing previous benchmarks by +10.4 hIoU on Pascal VOC and +0.9 hIoU on COCO-Stuff datasets.</li>
+                </ul>
+            </div>
+
+            <!-- 2. Real Time Bangla Number Plate Recognition -->
+            <div class="mb-6 p-4 border border-gray-100 rounded-lg bg-white hover:shadow-lg transition duration-300">
+                <h3 class="text-xl font-semibold text-gray-900 mb-1">Real Time Bangla Number Plate Recognition using Deep Learning</h3>
+                <p class="text-sm text-gray-500 mb-3">R&D for aamra Networks Limited</p>
+                <ul class="research-list text-gray-700 text-base space-y-2">
+                    <li>Designed an innovative solution for real-time detection and recognition of Bangla license plates using advanced Deep Learning.</li>
+                    <li>Implemented an advanced post-processing voting-mechanism for near-perfect accuracy and report generation (CSV reports with timestamps).</li>
+                </ul>
+            </div>
+
+            <!-- 3. VeloTrack & Invistico Airlines Data Analysis -->
+             <div class="p-4 border border-gray-100 rounded-lg bg-white hover:shadow-lg transition duration-300">
+                <h3 class="text-xl font-semibold text-gray-900 mb-1">Other Key Projects</h3>
+                <ul class="research-list text-gray-700 text-base space-y-2">
+                    <li>VeloTrack: Vehicle Velocity Analysis System: Developed a system using YOLOv5 and DeepSort for calculating vehicle velocity from CCTV footage, logging speed, license plate, and time.</li>
+                    <li>Invistico Airlines Data Analysis: Finalist in an IIT Roorkee challenge (100+ teams) focused on developing a predictive model and identifying influential factors using Machine Learning techniques.</li>
+                </ul>
+            </div>
+        </section>
+
+
+        <!-- 3. PROFESSIONAL EXPERIENCE SECTION -->
+        <section id="experience" class="mb-8 pt-8 -mt-8"> <!-- Anchor offset added -->
+            <h2 class="text-2xl font-bold section-heading text-primary-blue">Professional Experience</h2>
+
+            <div class="space-y-4">
+                <div class="flex flex-col md:flex-row justify-between pb-2 border-b border-gray-100">
+                    <div>
+                        <h3 class="font-semibold text-lg text-gray-900">Lecturer, Dept of CSE</h3>
+                        <p class="text-md text-gray-600">Bangladesh University of Business and Technology</p>
+                        <ul class="research-list text-sm text-gray-700 mt-1">
+                            <li>Taught courses including: Object Oriented Programming and Discrete Math.</li>
+                        </ul>
+                    </div>
+                    <div class="text-right text-sm text-gray-500 md:pl-4 pt-1 md:pt-0">
+                        <p>October 2023 – August 2024</p>
+                        <p>Mirpur, Dhaka</p>
+                    </div>
+                </div>
+
+                <div class="flex flex-col md:flex-row justify-between pb-2 border-b border-gray-100">
+                    <div>
+                        <h3 class="font-semibold text-lg text-gray-900">Machine Learning Engineer (R&D), AI Dept.</h3>
+                        <p class="text-md text-gray-600">Hawar IT Limited</p>
+                        <p class="text-sm text-gray-700 mt-1">Designed and implemented algorithms for Point Cloud Processing (using Open3d, Python, NumPy).</p>
+                    </div>
+                    <div class="text-right text-sm text-gray-500 md:pl-4 pt-1 md:pt-0">
+                        <p>July 2023 – September 2023</p>
+                        <p>Mirpur, Dhaka</p>
+                    </div>
+                </div>
+
+                <div class="flex flex-col md:flex-row justify-between pb-2 border-b border-gray-100">
+                    <div>
+                        <h3 class="font-semibold text-lg text-gray-900">Executive, R&D and Pre-Sales</h3>
+                        <p class="text-md text-gray-600">aamra Networks Limited</p>
+                        <p class="text-sm text-gray-700 mt-1">Key involvement in Bangla Number Plate Recognition and the development/deployment of a Face Recognition System.</p>
+                    </div>
+                    <div class="text-right text-sm text-gray-500 md:pl-4 pt-1 md:pt-0">
+                        <p>October 2021 – December 2022</p>
+                        <p>Banani, Dhaka</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. EDUCATION SECTION -->
+        <section id="education" class="mb-8 pt-8 -mt-8"> <!-- Anchor offset added -->
+            <h2 class="text-2xl font-bold section-heading text-primary-blue">Education</h2>
+             <div class="space-y-4">
+                <div class="flex flex-col md:flex-row justify-between pb-2 border-b border-gray-100">
+                    <div>
+                        <h3 class="font-semibold text-lg text-gray-900">Ph.D. in Computer Science</h3>
+                        <p class="text-md text-gray-600">University of California, Riverside (UCR)</p>
+                        <p class="text-sm text-gray-700 mt-1 font-medium">Research Domain: Question Answering</p>
+                    </div>
+                    <div class="text-right text-sm text-gray-500 md:pl-4 pt-1 md:pt-0">
+                        <p>Sept 2024 – Currently enrolled</p>
+                        <p>California, USA</p>
+                    </div>
+                </div>
+
+                <div class="flex flex-col md:flex-row justify-between">
+                    <div>
+                        <h3 class="font-semibold text-lg text-gray-900">BSc. in Computer Science and Engineering</h3>
+                        <p class="text-md text-gray-600">Islamic University of Technology (IUT)</p>
+                        <p class="text-sm text-gray-700 mt-1 font-medium">CGPA: 3.92 (Top Tier)</p>
+                    </div>
+                    <div class="text-right text-sm text-gray-500 md:pl-4 pt-1 md:pt-0">
+                        <p>Jan 2019 – May 2023</p>
+                        <p>Bangladesh</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. EXTRACURRICULAR SECTION -->
+        <section id="extracurricular" class="mb-8 pt-8 -mt-8"> <!-- Anchor offset added -->
+            <h2 class="text-2xl font-bold section-heading text-primary-blue">Extracurricular Activities & Achievements</h2>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <div>
+                    <h3 class="font-semibold text-lg text-gray-900 mb-2">Activities</h3>
+                    <ul class="research-list text-gray-700 text-base space-y-2">
+                        <li>Vice President, IUT Debating Society.</li>
+                        <li>Runner-up (Novice Category) in IUB Ascensions 19, a major debating event with over 120 teams.</li>
+                        <li>Participated in more than 25 local and international debate tournaments.</li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="font-semibold text-lg text-gray-900 mb-2">Key Achievements</h3>
+                    <ul class="research-list text-gray-700 text-base space-y-2">
+                        <li>OIC Scholarship, IUT: Recipient of a \$13,500 scholarship for outstanding academic achievement.</li>
+                        <li>Winner, SAIYN Idea Competition: Developed an app for real-time plant disease detection.</li>
+                        <li>Champion, App Idea Competition 2019, IUT.</li>
+                        <li>Finalist, Cognizance 2021 (developed a predictive model using machine learning).</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+        
+        <!-- SKILLS SECTION (Kept at the bottom for reference) -->
+        <section id="software" class="pt-8 -mt-8"> <!-- Anchor offset added -->
+            <h2 class="text-2xl font-bold section-heading text-primary-blue">Technical Skills</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-x-10 gap-y-4 text-gray-700">
+                <div>
+                    <p class="font-semibold text-gray-900 mb-1">Programming Languages:</p>
+                    <p class="text-md">Python, C, C++, PL/SQL, Shell</p>
+                </div>
+                <div>
+                    <p class="font-semibold text-gray-900 mb-1">Frameworks & Libraries:</p>
+                    <p class="text-md">PyTorch, Keras, Scikit-learn, Flask, OpenCV, Pandas, Django, Open3D</p>
+                </div>
+                 <div>
+                    <p class="font-semibold text-gray-900 mb-1">Databases:</p>
+                    <p class="text-md">Oracle, MySQL</p>
+                </div>
+                <div>
+                    <p class="font-semibold text-gray-900 mb-1">Tools & Platforms:</p>
+                    <p class="text-md">Git, Ubuntu Linux, Jupyter</p>
+                </div>
+            </div>
+        </section>
+
+    </div>
+
+</body>
+</html>
